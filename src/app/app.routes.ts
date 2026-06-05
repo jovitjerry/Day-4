@@ -6,7 +6,8 @@ import { Content } from './content/content';
 
 export const routes: Routes = [
     {path:'',component:Home},
-    {path:"products",component:Products},
-    {path:"contact",component:Contact},
-    {path:"proddetail/:id",component:Content}
+    {path:'recipes',component:Products},
+    {path:'contact',component:Contact},
+    {path:'recipedetail/:id',component:Content}
 ];
+

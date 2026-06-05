@@ -1,0 +1,123 @@
+/* Recipe Detail — RecipeHub */
+
+.rh-detail {
+  padding-top: 2rem;
+  padding-bottom: 4rem;
+}
+
+.rh-detail__img-wrap {
+  border-radius: 16px;
+  overflow: hidden;
+  background: #f8f9fa;
+}
+
+.rh-detail__img {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  display: block;
+}
+
+.rh-detail__body {
+  padding: 0.5rem 0;
+}
+
+.rh-detail__title {
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  color: #1a1a2e;
+  margin-bottom: 0.75rem;
+  line-height: 1.25;
+}
+
+/* ── Time Cards ──────────────────────── */
+.rh-detail__times {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.rh-detail__time-item {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  background: #fff;
+  border: 1px solid #e8e8e8;
+  border-radius: 12px;
+  padding: 0.6rem 1rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  flex: 1;
+  min-width: 100px;
+}
+
+.rh-detail__time-icon {
+  font-size: 1.4rem;
+}
+
+.rh-detail__time-label {
+  font-size: 0.7rem;
+  color: #aaa;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+}
+
+.rh-detail__time-val {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #1a1a2e;
+}
+
+/* ── Instructions ────────────────────── */
+.rh-detail__instructions {
+  margin-top: 0.5rem;
+}
+
+.rh-detail__section-title {
+  font-size: 1.2rem;
+  color: #1a1a2e;
+  margin-bottom: 1rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 2px solid #ff7b00;
+  display: inline-block;
+}
+
+.rh-detail__steps {
+  padding-left: 1.2rem;
+}
+
+.rh-detail__step {
+  font-size: 0.93rem;
+  color: #444;
+  line-height: 1.7;
+  margin-bottom: 0.65rem;
+}
+
+/* ── Shared badge styles ─────────────── */
+.rh-badge {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.3rem 0.7rem;
+  border-radius: 50px;
+  background-color: #f0f0f0;
+  color: #555;
+}
+
+.rh-badge--cuisine {
+  background-color: rgba(255, 123, 0, 0.1);
+  color: #c85a00;
+}
+
+.rh-badge--easy   { background-color: #d4edda; color: #1a6930; }
+.rh-badge--medium { background-color: #fff3cd; color: #7d5800; }
+.rh-badge--hard   { background-color: #f8d7da; color: #842029; }
+
+/* ── Rating ──────────────────────────── */
+.rh-card__rating {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+.rh-card__stars    { color: #f59e0b; font-size: 1.2rem; }
+.rh-card__rating-val { font-weight: 700; color: #1a1a2e; }
+.rh-card__rating-label { font-size: 0.8rem; color: #aaa; }

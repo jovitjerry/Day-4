@@ -1,0 +1,76 @@
+/* Recipes Page — RecipeHub */
+
+.rh-recipes-page {
+  min-height: 80vh;
+  background-color: #f8f9fa;
+}
+
+/* ── Page Header ─────────────────────── */
+.rh-recipes-header {
+  background: linear-gradient(135deg, #ff7b00 0%, #ff5500 100%);
+  color: #ffffff;
+  padding: 3rem 0 2.5rem;
+  text-align: center;
+}
+
+.rh-recipes-header__title {
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  color: #ffffff;
+  margin-bottom: 0.5rem;
+}
+
+.rh-recipes-header__sub {
+  font-size: 1rem;
+  opacity: 0.88;
+  margin-bottom: 1.8rem;
+}
+
+/* ── Search ──────────────────────────── */
+.rh-search {
+  max-width: 540px;
+  margin: 0 auto;
+}
+
+.rh-search__input {
+  width: 100%;
+  padding: 0.85rem 1.4rem;
+  font-size: 1rem;
+  font-family: 'Outfit', sans-serif;
+  border: 2px solid transparent;
+  border-radius: 50px;
+  outline: none;
+  background: #ffffff;
+  color: #1a1a2e;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+  transition: border-color 0.25s, box-shadow 0.25s;
+}
+
+.rh-search__input:focus {
+  border-color: #ff7b00;
+  box-shadow: 0 4px 20px rgba(255, 123, 0, 0.25);
+}
+
+/* ── Grid ────────────────────────────── */
+.rh-recipes-grid {
+  padding: 2.5rem 0 3rem;
+}
+
+/* ── Loading & Empty ─────────────────── */
+.rh-loading {
+  width: 100%;
+  text-align: center;
+  padding: 5rem 0;
+}
+
+.rh-no-results {
+  width: 100%;
+  text-align: center;
+  padding: 4rem 0;
+  color: #6c757d;
+  font-size: 1rem;
+}
+
+.rh-no-results__icon {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}

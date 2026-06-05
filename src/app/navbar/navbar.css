@@ -1,3 +1,64 @@
-p{
-    color: blue;
+/* Navbar — RecipeHub */
+.rh-navbar {
+  background-color: #ffffff;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  padding: 0.85rem 1.5rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
 }
+
+.rh-navbar__inner {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.rh-navbar__brand {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ff7b00 !important;
+  text-decoration: none;
+  letter-spacing: -0.3px;
+  transition: all 0.2s ease;
+}
+
+.rh-navbar__brand:hover {
+  color: #e06a00 !important;
+}
+
+.rh-navbar__link {
+  font-family: 'Outfit', sans-serif;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #1a1a2e !important;
+  padding: 0.4rem 0.8rem !important;
+  border-radius: 8px;
+  position: relative;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.rh-navbar__link::after {
+  content: '';
+  position: absolute;
+  bottom: 2px;
+  left: 0.8rem;
+  right: 0.8rem;
+  height: 2px;
+  background-color: #ff7b00;
+  border-radius: 2px;
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.25s ease;
+}
+
+.rh-navbar__link:hover::after,
+.rh-navbar__link.active::after {
+  transform: scaleX(1);
+}
+
+.rh-navbar__link:hover {
+  color: #ff7b00 !important;
+  background-color: rgba(255, 123, 0, 0.06) !important;
+}

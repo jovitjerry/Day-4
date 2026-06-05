@@ -1,34 +1,46 @@
-<div class="card h-100 shadow-sm" style="width: 18rem;" [routerLink]="['/proddetail',product.id]">
+<div class="rh-card" [routerLink]="['/recipedetail', product.id]">
 
-  <img src="{{product.image}}"
-       class="card-img-top p-3"
-       style="height: 250px; object-fit: contain;"
-       alt="...">
+  <!-- Image -->
+  <div class="rh-card__img-wrapper">
+    <img
+      [src]="product.image"
+      class="rh-card__img"
+      [alt]="product.name"
+      loading="lazy">
+  </div>
 
-  <div class="card-body d-flex flex-column">
+  <!-- Body -->
+  <div class="rh-card__body">
 
-    <h5 class="card-title">
-      {{product.title}}
-    </h5>
+    <!-- Name -->
+    <h5 class="rh-card__name">{{ product.name }}</h5>
 
-    <p class="card-text">
-      {{product.description}}
-    </p>
+    <!-- Badges row -->
+    <div class="rh-card__badges">
+      <span class="rh-badge rh-badge--cuisine">🌍 {{ product.cuisine }}</span>
+      <span class="rh-badge"
+            [class.rh-badge--easy]="product.difficulty === 'Easy'"
+            [class.rh-badge--medium]="product.difficulty === 'Medium'"
+            [class.rh-badge--hard]="product.difficulty === 'Hard'">
+        {{ product.difficulty }}
+      </span>
+    </div>
 
-    <h6>
-      {{product.category}}
-    </h6>
+    <!-- Time info -->
+    <div class="rh-card__times">
+      <span class="rh-card__time">⏱ Prep: {{ product.prepTimeMinutes }} min</span>
+      <span class="rh-card__time">🔥 Cook: {{ product.cookTimeMinutes }} min</span>
+    </div>
 
-    <h6 class="text-primary">
-      {{product.price}}$
-    </h6>
+    <!-- Rating -->
+    <div class="rh-card__rating">
+      <span class="rh-card__stars">★</span>
+      <span class="rh-card__rating-val">{{ product.rating }}</span>
+      <span class="rh-card__rating-label">/ 5</span>
+    </div>
 
-    <a 
-       class="btn btn-primary mt-auto">
-
-      Add to cart
-
-    </a>
+    <!-- CTA -->
+    <button class="btn btn-primary rh-card__cta">View Recipe →</button>
 
   </div>
 

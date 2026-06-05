@@ -1,0 +1,23 @@
+/* Footer — RecipeHub */
+
+.rh-footer {
+  border-top: 3px solid #ff7b00 !important;
+}
+
+.rh-footer__brand {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.3rem;
+  color: #ff7b00 !important;
+}
+
+.rh-footer__tagline {
+  color: #ccc;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.rh-footer__copy,
+.rh-footer__social {
+  font-size: 0.83rem;
+  color: #aaa;
+}

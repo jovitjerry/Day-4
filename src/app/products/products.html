@@ -1,17 +1,47 @@
-<br>
-<h1 class="text-center my-4">
-    Our Products
-</h1>
-<br>
-<br>
-<div class="container text-center">
-    <div class="row g-4">
-        @for (item of data; track item.id) {
-        <div class="col">
-            <app-card [product]="item"></app-card>
-        </div>
-        } @empty {
-        <li>There are no items.</li>
-        }
+<div class="rh-recipes-page">
+
+  <!-- Page Header -->
+  <div class="rh-recipes-header">
+    <div class="container">
+      <h1 class="rh-recipes-header__title">Explore Recipes</h1>
+      <p class="rh-recipes-header__sub">Discover delicious meals from cuisines around the world</p>
+
+      <!-- Search Box -->
+      <div class="rh-search">
+        <input
+          id="recipe-search"
+          type="text"
+          class="rh-search__input"
+          placeholder="🔍  Search recipes by name..."
+          [(ngModel)]="searchTerm"
+          (input)="onSearch()">
+      </div>
     </div>
+  </div>
+
+  <!-- Cards Grid -->
+  <div class="container rh-recipes-grid">
+    <div class="row g-4">
+      @for (item of filteredData; track item.id) {
+        <div class="col-xl-3 col-md-6 col-12">
+          <app-card [product]="item"></app-card>
+        </div>
+      } @empty {
+        @if (data.length === 0) {
+          <!-- Loading State -->
+          <div class="rh-loading">
+            <div class="spinner-border text-warning" role="status" style="width:3rem;height:3rem;"></div>
+            <p class="mt-3 text-muted">Loading recipes...</p>
+          </div>
+        } @else {
+          <!-- No Results -->
+          <div class="rh-no-results">
+            <p class="rh-no-results__icon">🍽️</p>
+            <p>No recipes found for "<strong>{{ searchTerm }}</strong>"</p>
+          </div>
+        }
+      }
+    </div>
+  </div>
+
 </div>

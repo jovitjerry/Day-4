@@ -7,11 +7,11 @@ import { Injectable } from '@angular/core';
 export class ApiService {
   constructor(private http: HttpClient) { }
 
-  getFakeStoreItems(){
-    return this.http.get("https://fakestoreapi.com/products")
+  getRecipes() {
+    return this.http.get('https://dummyjson.com/recipes?limit=50');
   }
-    getFakeStoreItemsByID(id: string){
-    return this.http.get(`https://fakestoreapi.com/products/${id}`)
+
+  getRecipeById(id: string) {
+    return this.http.get(`https://dummyjson.com/recipes/${id}`);
   }
 }
-

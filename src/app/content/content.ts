@@ -18,7 +18,7 @@ export class Content {
   ngOnInit() {
     let id = this.route.snapshot.paramMap.get('id');
     if (id) {
-      this.api.getFakeStoreItemsByID(id).subscribe((res: any) => {
+      this.api.getRecipeById(id).subscribe((res: any) => {
         this.product = res;
         this.cdr.detectChanges();
       });
